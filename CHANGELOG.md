@@ -1,5 +1,14 @@
 # Changelog
 
+## Changes from v0.10.41 to v0.10.42
+
+### Chores
+- update base for descriptors (#597)  ([09afb3e](https://github.com/telicent-oss/telicent-base-images/commit/09afb3e90b39bcc73203a7a92a193d429c5d2a8f))
+### Others
+- [TC-643] Fixing CVE failures in Deletion Worker build ([535d5c1](https://github.com/telicent-oss/telicent-base-images/commit/535d5c15d70fc191f74247d9b33e353cb50c61a7))
+- [TC-643] Fixing CVE failures in Graph build ([3532d03](https://github.com/telicent-oss/telicent-base-images/commit/3532d03cd7ed32241470e5673d7f969a3abb6fa1))
+- [TC-643] Need CVE coverage for Auth Server GUI client (#592) ([2ab7120](https://github.com/telicent-oss/telicent-base-images/commit/2ab712024555947f5100f461fbdf8a48b06a4410))
+
 ## Changes from v0.10.40 to v0.10.41
 
 ### Chores
