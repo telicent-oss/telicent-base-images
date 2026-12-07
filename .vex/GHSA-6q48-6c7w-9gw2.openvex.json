@@ -3,16 +3,43 @@
   "@id": "https://openvex.dev/docs/public/vex-3be17bd4-4e42-4dc7-a8ad-dc223f59acc5",
   "author": "Telicent Ltd",
   "timestamp": "2026-10-21T15:47:26Z",
-  "version": 1,
+  "version": 2,
   "statements": [
     {
       "vulnerability": {
-        "name": "GHSA-6q48-6c7w-9gw2"
+        "name": "GHSA-6q48-6c7w-9gw2",
+        "aliases": [
+          "CVE-2026-144304"
+        ]
       },
       "timestamp": "2026-10-21T15:47:26Z",
       "products": [
         {
           "@id": "pkg:pypi/certifi@2026.6.17"
+        },
+        {
+          "@id": "pkg:rpm/redhat/python3.12-pip@23.2.1-5.el9"
+        },
+        {
+          "@id": "pkg:rpm/redhat/python3.12-pip@23.2.1-5.el9?arch=noarch&distro=redhat-9.9"
+        },
+        {
+          "@id": "pkg:rpm/redhat/python3.12-pip@23.2.1-5.el9?arch=aarch64&distro=redhat-9.9"
+        },
+        {
+          "@id": "pkg:rpm/redhat/python3.12-pip@23.2.1-5.el9?arch=x86_64&distro=redhat-9.9"
+        },
+        {
+          "@id": "pkg:rpm/redhat/python3.12-pip-wheel@23.2.1-5.el9"
+        },
+        {
+          "@id": "pkg:rpm/redhat/python3.12-pip-wheel@23.2.1-5.el9?arch=noarch&distro=redhat-9.9"
+        },
+        {
+          "@id": "pkg:rpm/redhat/python3.12-pip-wheel@23.2.1-5.el9?arch=aarch64&distro=redhat-9.9"
+        },
+        {
+          "@id": "pkg:rpm/redhat/python3.12-pip-wheel@23.2.1-5.el9?arch=x86_64&distro=redhat-9.9"
         }
       ],
       "status": "not_affected",
