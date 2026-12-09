@@ -1,6 +1,6 @@
 schema_version: 1
 
-from: "redhat/ubi9-minimal:9.9-1796160797"
+from: "redhat/ubi9-minimal:9.9-1796753429"
 
 name: &name "telicent-nodejs22"
 version: &version "1.0.44"
