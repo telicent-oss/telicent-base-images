@@ -1,5 +1,12 @@
 # Changelog
 
+## Changes from v0.10.43 to v0.10.44
+
+### Chores
+- update base for descriptors (#602)  ([04a6af4](https://github.com/telicent-oss/telicent-base-images/commit/04a6af4226c2c3ec541c35ee9efb59d187d082f8))
+### Others
+- [TC-643] Suppressing a bunch of base image CVEs ([953dc26](https://github.com/telicent-oss/telicent-base-images/commit/953dc26f87bedf669d62e3763a2d7fe0ec488df5))
+
 ## Changes from v0.10.42 to v0.10.43
 
 ### Chores
