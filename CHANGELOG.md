@@ -1,5 +1,12 @@
 # Changelog
 
+## Changes from v0.10.44 to v0.10.45
+
+### Chores
+- update base for descriptors (#605)  ([0921c8b](https://github.com/telicent-oss/telicent-base-images/commit/0921c8bc1ecf2afc04bfb5d8f1fa13f1e501a8f0))
+### Others
+- [TC-643] Suppressing a Jetty CVEs that are brought in by a test dependency. ([19c9c29](https://github.com/telicent-oss/telicent-base-images/commit/19c9c2917f368c8bdcd0d4470aab828985846538))
+
 ## Changes from v0.10.43 to v0.10.44
 
 ### Chores
