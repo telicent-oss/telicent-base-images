@@ -1,7 +1,7 @@
 # Experimental UBI 10 variant; excluded from automated releases.
 schema_version: 1
 
-from: "registry.access.redhat.com/ubi10/ubi-minimal:10.3-1795002774"
+from: "redhat/ubi10-minimal:1796911441"
 
 name: &name "telicent-java21-ubi10"
 version: &version "0.1.0"

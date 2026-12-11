@@ -1,15 +1,18 @@
 # Experimental image descriptors
 
 Descriptors here are excluded from automated release builds, version increments,
-and the scheduled UBI 9 base updater. They can be built locally from the repository
+and the scheduled base updater. They can be built locally from the repository
 root using the normal helper:
 
 ```bash
 ./.dev/build-image.sh ./future-descriptors/telicent-base-java-ubi10.yaml
-./.dev/build-image.sh ./future-descriptors/telicent-base-python314-ubi10.yaml
+./.dev/build-image.sh ./image-descriptors/telicent-base-python314.yaml
 ```
 
-These produce `telicent-java21-ubi10:0.1.0` and
+Python 3.14 has been promoted to `image-descriptors` and participates in automated
+releases and base updates. Its published image name remains `telicent-python3.14-ubi10`.
+
+These commands produce `telicent-java21-ubi10:0.1.0` and
 `telicent-python3.14-ubi10:0.1.0`. Both use a pinned UBI 10 Minimal base and
 install timezone data explicitly. Java reuses the Temurin 21 modules; Python
 uses a dedicated RPM-based Python 3.14 module and the shared virtual environment

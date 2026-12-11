@@ -1,4 +1,4 @@
-name: Red Hat UBI9 minimal image update check
+name: Red Hat UBI minimal image update check
 
 on:
   workflow_dispatch:
@@ -20,15 +20,8 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: 3.12
-
-      - name: Install Dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install requests
+      - name: Test Descriptor Updater
+        run: bash tests/test_descriptor_updater_bash.sh
 
       - name: Run Descriptor Updater
         run: |
@@ -52,5 +45,5 @@ jobs:
           branch: chore/update-descriptors
           title: "chore(bot): update base for descriptors"
           body: |
-            This PR updates the descriptors using the latest released versions of ubi9 minimal.
+            This PR updates the descriptors using the latest released versions of UBI minimal for each descriptor’s major version.
           labels: "chore"

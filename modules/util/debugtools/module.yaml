@@ -6,7 +6,7 @@ description: "Debugging and troubleshooting tools for runtime images."
 packages:
   install:
     - bind-utils
-    - curl-minimal
+    - curl
     - gdb
     - iproute
     - iputils
