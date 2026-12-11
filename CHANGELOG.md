@@ -1,5 +1,10 @@
 # Changelog
 
+## Changes from v0.10.45 to v0.10.46
+
+### Chores
+- update base for descriptors (#607)  ([fd0813f](https://github.com/telicent-oss/telicent-base-images/commit/fd0813f7a49fd14e9da1a53ed4b354a932f4aa44))
+
 ## Changes from v0.10.44 to v0.10.45
 
 ### Chores
