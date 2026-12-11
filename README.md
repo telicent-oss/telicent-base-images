@@ -412,7 +412,11 @@ To test the current suppressions against an image run the following script:
 ```
 
 #### Grype
-Experimental: This has to translate the vex files into a more grype-friendly format (see https://github.com/telicent-oss/grype-action)
+Requires a Grype version with native `--vex` support. The wrapper passes the
+OpenVEX documents directly to Grype, preserving their product and package scope.
+Repository-local `.grype.yaml` settings are also retained. It does not turn VEX
+statements into CVE-wide ignore rules. See the [UBI 10 Java VEX review](.vex/README.md)
+for assessed packages, remaining investigations and scope regression tests.
 ```bash
 ./grype-with-vex.sh telicent/telicent-java21
 ```
