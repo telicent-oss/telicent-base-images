@@ -8,7 +8,7 @@ You can view the full text of the Apache License [here](http://www.apache.org/li
 
 ### Built Image License
 When building container images using this source code, please note that the resulting container image is **not**
-licensed under Apache 2.0. Instead, the image is subject to the **Red Hat Universal Base Image (UBI) 9 End User License
+licensed under Apache 2.0. Instead, the image is subject to the **Red Hat Universal Base Image (UBI) End User License
 Agreement (EULA)**. You can find the UBI EULA
 [here](https://www.redhat.com/en/about-red-hat-end-user-license-agreements#UBI).
 
@@ -76,7 +76,8 @@ Only the bare minimum software is installed, users might need to enable addition
 packages to make their software work. Please refer to https://access.redhat.com/articles/4238681 for more information 
 on repositories.
 
-To temporarily enable a repo pass the following flag to `microdnf` command  `--enablerepo=ubi-9-appstream-rpms`
+To temporarily enable a repo pass the following flag to `microdnf` command  `--enablerepo=ubi-10-appstream-rpms` for UBI 10 images
+(or `--enablerepo=ubi-9-appstream-rpms` for UBI 9 images)
 
 
 When building on top of the images make sure you switch to `USER 0(root)` in your container file, then for apps
@@ -84,6 +85,19 @@ switch back to "USER user(185)"
 
 Upon running an image the workdir is set to `/home/user`
 
+
+### Base operating systems
+
+Java and Python 3.14 images use UBI 10.
+Python 3.12, Node.js and NGINX images retain UBI 9.
+The scheduled updater tracks each descriptor’s existing repository and major version.
+Run `./descriptor-updater-alternative.sh [descriptor-directory]` to update bases
+using Bash, `curl` and `jq`; Python is not required. The separate
+`descriptor-updater.py` provides the Python alternative.
+Python 3.14 is released as `telicent-python3.14-ubi10`.
+The Java performance image attempts to install `sysstat` and `kernel-tools`, but
+they are optional and unavailable in the current UBI 10 repositories. Use host
+profiling tools when `iostat` or `perf` is required.
 
 ### Python Image
 
@@ -398,7 +412,11 @@ To test the current suppressions against an image run the following script:
 ```
 
 #### Grype
-Experimental: This has to translate the vex files into a more grype-friendly format (see https://github.com/telicent-oss/grype-action)
+Requires a Grype version with native `--vex` support. The wrapper passes the
+OpenVEX documents directly to Grype, preserving their product and package scope.
+Repository-local `.grype.yaml` settings are also retained. It does not turn VEX
+statements into CVE-wide ignore rules. See the [UBI 10 Java VEX review](.vex/README.md)
+for assessed packages, remaining investigations and scope regression tests.
 ```bash
 ./grype-with-vex.sh telicent/telicent-java21
 ```
