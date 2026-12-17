@@ -1,5 +1,19 @@
 # Changelog
 
+## Changes from v0.10.46 to v0.10.47
+
+### Chores
+- update base for descriptors (#615)  ([c3ebfc9](https://github.com/telicent-oss/telicent-base-images/commit/c3ebfc97841f59206d1906cc56b9428cb1523e83))
+- update base for descriptors (#613)  ([db5d0fb](https://github.com/telicent-oss/telicent-base-images/commit/db5d0fb033f6f235c0c332bf38550fa8f0554f9a))
+### Fixes
+- Adding suppression files for CVE-2026-137717 & CVE-2026-150246 (#616)  ([6421589](https://github.com/telicent-oss/telicent-base-images/commit/64215890e556f6cefefd6028fb37078f67390d8e))
+### Others
+- Suppress CVE-2026-136270 (#611) ([750308c](https://github.com/telicent-oss/telicent-base-images/commit/750308cbbf5fbc2fbfb95b4bf810584fc41d94c8))
+- [TC-643] Extending coverage of existing SSL CVEs to newer base image ([446ce98](https://github.com/telicent-oss/telicent-base-images/commit/446ce98e34c1158312eb88773a882a3887a68a6c))
+- [TC-721] Adding UBI-10 image for testing for both Java & Python. Removing old defunct not-in-use descriptor too. (#582) ([20fc9e4](https://github.com/telicent-oss/telicent-base-images/commit/20fc9e47e15268fe58b07165b7bb56d33ac0e14f))
+- upversion 76641 ([aeb4edd](https://github.com/telicent-oss/telicent-base-images/commit/aeb4edd73b3cd700bd32ef50935719769f9ff904))
+- add id products for CVE-2026-76641 ([bbd1f75](https://github.com/telicent-oss/telicent-base-images/commit/bbd1f75b9db35482c22ccc12ac7d99bf2a84dbd4))
+
 ## Changes from v0.10.45 to v0.10.46
 
 ### Chores
