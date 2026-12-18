@@ -1,6 +1,6 @@
 schema_version: 1
 
-from: "redhat/ubi9-minimal:9.9-1797412463"
+from: "redhat/ubi9-minimal:9.9-1797496055"
 
 name: &name "telicent-nginx1.30"
 version: &version "1.0.52"
