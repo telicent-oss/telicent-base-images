@@ -3,7 +3,7 @@ schema_version: 1
 from: "redhat/ubi9-minimal:9.9-1797496055"
 
 name: &name "telicent-java21-perf"
-version: &version "1.2.93"
+version: &version "1.2.94"
 description: &description "Telicent's Java performance base image built on Red Hat UBI9 minimal."
 
 # Ensure compliance with Red Hat UBI EULA
